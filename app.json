@@ -23,17 +23,28 @@
           "backgroundColor": "#0C0E0D",
           "imageWidth": 200
         }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "GeoTrail necesita tus fotos para que puedas enviar imágenes al chat del grupo.",
+          "cameraPermission": "GeoTrail necesita la cámara para que puedas enviar una foto al chat del grupo."
+        }
       ]
     ],
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "bundleIdentifier": "com.geotrail.app"
     },
     "android": {
+      "package": "com.geotrail.app",
       "adaptiveIcon": {
         "foregroundImage": "./assets/adaptive-icon.png",
         "backgroundColor": "#0C0E0D"
       },
       "permissions": [
+        "android.permission.ACCESS_FINE_LOCATION",
+        "android.permission.ACCESS_COARSE_LOCATION",
         "android.permission.READ_PHONE_STATE"
       ]
     },
